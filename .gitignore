@@ -1,0 +1,29 @@
+# 依赖
+node_modules/
+dist/
+dist-ssr/
+
+# 构建文件
+*.zip
+*.local
+
+# 日志
+*.log
+logs/
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# PDF文件（如果不需要版本控制）
+# *.pdf
